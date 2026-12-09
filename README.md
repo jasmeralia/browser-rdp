@@ -95,6 +95,7 @@ Notes:
 - [`autoconfig.js`](autoconfig.js): Firefox autoconfig loader.
 - [`xfce4-defaults/`](xfce4-defaults/): XFCE window manager and appearance defaults.
 - [`.github/workflows/publish.yml`](.github/workflows/publish.yml): CI for building and publishing the image to GHCR.
+- [`.github/workflows/codeql.yml`](.github/workflows/codeql.yml): CodeQL analysis for GitHub Actions and JavaScript/TypeScript.
 
 ## License
 
